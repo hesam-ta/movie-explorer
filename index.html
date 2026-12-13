@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Explorer</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <a href="#" class="logo">
+          <span class="logo-icon">▶</span>
+          Movie<span>Explorer</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#" class="nav-link active" id="home-link">Discover</a>
+          <a href="favorites.html" class="nav-link" id="favorites-link"
+            >My Favorites</a
+          >
+        </nav>
+        <div class="favorites-counter">
+          <span>♥ Favorites:</span>
+          <span id="favorites-count">0</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">YOUR MOVIE DESTINATION</span>
+          <h1>Discover Your Next <span>Favorite Movie</span></h1>
+          <p>
+            Explore thousands of movies, discover hidden gems and find your next
+            favorite film.
+          </p>
+
+          <form id="search-form" class="search-form">
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Search for movies..."
+              autocomplete="off"
+            />
+            <button type="submit" id="search-button">Search</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Movies Section -->
+      <section class="movies-section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">EXPLORE COLLECTION</span>
+            <h2 id="section-title">Popular Movies</h2>
+          </div>
+
+          <div class="filters">
+            <select id="genre-filter">
+              <option value="">All Genres</option>
+              <!-- <option value="28">Action</option>
+              <option value="12">Adventure</option>
+              <option value="16">Animation</option>
+              <option value="35">Comedy</option>
+              <option value="80">Crime</option>
+              <option value="18">Drama</option>
+              <option value="14">Fantasy</option>
+              <option value="27">Horror</option>
+              <option value="10749">Romance</option>
+              <option value="878">Science Fiction</option>
+              <option value="53">Thriller</option> -->
+            </select>
+
+            <select id="sort-filter">
+              <option value="popularity.desc">Most Popular</option>
+              <option value="vote_average.desc">Top Rated</option>
+              <option value="release_date.desc">Latest</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Status Messages -->
+        <div id="status" class="status">
+          Search for a movie or explore popular movies.
+        </div>
+
+        <div id="loading" class="loading-container">
+          <div class="spinner"></div>
+          <p>Loading movies...</p>
+        </div>
+
+        <!-- Movies Grid -->
+        <div id="movies-grid" class="movies-grid">
+          <!-- <div class="movie-card">
+            <img
+              src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+              alt="Movie Poster"
+              class="movie-poster"
+            />
+
+            <div class="movie-info">
+              <h3 class="movie-title">Oppenheimer</h3>
+
+              <div class="movie-meta">
+                <span class="movie-year">2023</span>
+                <span class="movie-rating">★ 8.1</span>
+              </div>
+
+              <button class="favorite-button">♡ Add to Favorites</button>
+            </div>
+          </div> -->
+        </div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="pagination">
+          <button id="prev-page" class="page-button" disabled>Previous</button>
+
+          <span id="page-info">Page 1</span>
+
+          <button id="next-page" class="page-button" disabled>Next</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>Movie Explorer © 2026 | Built with JavaScript</p>
+      </div>
+    </footer>
+
+    <!-- Movie Details Modal -->
+    <div class="movie-modal" id="movie-modal">
+      <div class="modal-content">
+        <button class="modal-close" id="modal-close" aria-label="Close">
+          &times;
+        </button>
+
+        <div class="modal-body">
+          <div class="modal-poster">
+            <img id="detail-poster" src="" alt="Movie Poster" />
+          </div>
+
+          <div class="modal-info">
+            <h2 id="detail-title"></h2>
+
+            <div class="modal-meta">
+              <span id="detail-date"></span>
+              <span id="detail-rating"></span>
+            </div>
+
+            <h3>Overview</h3>
+            <p id="detail-overview"></p>
+
+            <h3>Genres</h3>
+            <div class="modal-genres" id="detail-genres"></div>
+
+            <!-- Similar Movies -->
+            <section class="similar-section">
+              <h3 class="similar-title">Similar Movies</h3>
+
+              <div id="similar-movies" class="similar-movies">
+                <!-- نمونه کارت فیلم مشابه -->
+                <!-- <div class="similar-movie-card">
+                  <img
+                    src="https://image.tmdb.org/t/p/w500/example.jpg"
+                    alt="Movie Title"
+                  />
+
+                  <div class="similar-movie-info">
+                    <h4>Movie Title</h4>
+                    <span class="similar-movie-rating">★ 8.2</span>
+                  </div>
+                </div> -->
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

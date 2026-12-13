@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Favorites | Movie Explorer</title>
+
+    <link rel="stylesheet" href="favorites.css" />
+    <script type="module" src="favorites.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">🎬</span>
+          Movie Explorer
+        </a>
+
+        <a href="index.html" class="back-link">
+          <span>←</span> Back to Movies
+        </a>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="page-heading">
+        <div>
+          <span class="eyebrow">YOUR COLLECTION</span>
+          <h1>My Favorites</h1>
+          <p>Your personal collection of favorite movies.</p>
+        </div>
+
+        <div class="favorites-counter">
+          <span class="counter-icon">♥</span>
+          <span id="favorites-count">0 Movies</span>
+        </div>
+      </section>
+
+      <section class="favorites-section">
+        <div id="favorites-grid" class="movies-grid">
+          <!-- <div class="movie-card">
+            <img src="POSTER_URL" alt="MOVIE_TITLE" class="movie-poster" />
+
+            <div class="movie-info">
+              <h3 class="movie-title">Movie Title</h3>
+
+              <div class="movie-meta">
+                <span class="movie-year">2024</span>
+                <span class="movie-rating">★ 8.5</span>
+              </div>
+
+              <button class="remove-favorite-button" data-movie-id="123">
+                Remove from Favorites
+              </button>
+            </div>
+          </div> -->
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon">♡</div>
+          <h2>No Favorites Yet</h2>
+          <p>
+            You haven't added any movies to your favorites. Start exploring and
+            build your collection!
+          </p>
+          <a href="index.html" class="explore-button"> Explore Movies </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Movie Explorer &copy; 2026. Made for movie lovers.</p>
+    </footer>
+
+    <!-- Movie Details Modal -->
+    <div class="movie-modal" id="movie-modal">
+      <div class="modal-content">
+        <button class="modal-close" id="modal-close" aria-label="Close">
+          &times;
+        </button>
+
+        <div class="modal-body">
+          <div class="modal-poster">
+            <img id="detail-poster" src="" alt="Movie Poster" />
+          </div>
+
+          <div class="modal-info">
+            <h2 id="detail-title"></h2>
+
+            <div class="modal-meta">
+              <span id="detail-date"></span>
+              <span id="detail-rating"></span>
+            </div>
+
+            <h3>Overview</h3>
+            <p id="detail-overview"></p>
+
+            <h3>Genres</h3>
+            <div class="modal-genres" id="detail-genres"></div>
+
+            <!-- Similar Movies -->
+            <section class="similar-section">
+              <h3 class="similar-title">Similar Movies</h3>
+
+              <div id="similar-movies" class="similar-movies">
+                <!-- نمونه کارت فیلم مشابه -->
+                <!-- <div class="similar-movie-card">
+                  <img
+                    src="https://image.tmdb.org/t/p/w500/example.jpg"
+                    alt="Movie Title"
+                  />
+
+                  <div class="similar-movie-info">
+                    <h4>Movie Title</h4>
+                    <span class="similar-movie-rating">★ 8.2</span>
+                  </div>
+                </div> -->
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

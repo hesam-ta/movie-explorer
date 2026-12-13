@@ -1,0 +1,1 @@
+export const API_TOKEN = "YOUR_TMDB_API_READ_ACCESS_TOKEN";
